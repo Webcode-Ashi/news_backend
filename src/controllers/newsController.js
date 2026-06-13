@@ -29,18 +29,18 @@ exports.getHomepage = async (req, res) => {
       News.findOne({ heroStory: true }).lean(),
       News.find({ category: 'breaking' }).sort({ publishedAt: -1 }).limit(5).lean(),
       News.find({ trending: true }).sort({ editorialScore: -1 }).limit(5).lean(),
-      News.find({ category: 'world' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'business' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'technology' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'politics' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'energy' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'gulf' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'china' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'africa' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'security' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'media' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'sports' }).sort({ publishedAt: -1 }).limit(5).lean(),
-      News.find({ category: 'entertainment' }).sort({ publishedAt: -1 }).limit(5).lean()
+      News.find({ category: 'world' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'business' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'technology' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'politics' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'energy' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'gulf' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'china' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'africa' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'security' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'media' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'sports' }).sort({ publishedAt: -1 }).limit(11).lean(),
+      News.find({ category: 'entertainment' }).sort({ publishedAt: -1 }).limit(11).lean()
     ]);
 
     const data = {
